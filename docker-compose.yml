@@ -1,0 +1,9 @@
+services:
+  mozjpeg-builder:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mozjpeg-android-builder
+    volumes:
+      - ./output:/output
+    command: /src/build-android.sh
